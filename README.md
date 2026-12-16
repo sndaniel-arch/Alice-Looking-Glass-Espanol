@@ -14,18 +14,15 @@
 >
 > La licencia MIT ([LICENSE-MIT](LICENSE-MIT)) cubre solo el código y la documentación de nueva autoría. No cubre el juego original, sus recursos ni sus marcas. Ver el aviso completo de derechos y distribución en [LEGAL.md](LEGAL.md).
 
-## Mejoras que hicimos en esta variación
+## Mejoras que hice en esta variación
 
 Sobre el port original de Player1444, esta variación mejora la experiencia en español y la presentación, sin romper el funcionamiento del juego:
 
 - **Español oficial completo:** el juego funciona con los archivos oficiales en español de la edición europea (2000), con voces y subtítulos en español. No se reescribió ni se tradujo a mano ningún diálogo del juego.
 - **Launcher en español y rediseñado:** todos los textos del launcher traducidos (Auto / English / Русский / **Español**), con detección automática del idioma del sistema, y una estética gótica inspirada en el primer juego. También están en español el menú de ajustes dentro del juego, el editor de controles táctiles y los avisos.
 - **Controles táctiles nuevos:** medallones claros con los iconos reales del juego y anillo de bronce, botón CORRE con el Conejo Blanco, botones de arriba en español con letras limpias y legibles (MENU, MAPA, VISTA, AYUDA, PIE, GUARDAR, CARGAR) y juguetes separados abajo. Mismas funciones que los controles originales, solo cambia dónde y cómo se dibujan, y cada botón se puede mover, cambiar de tamaño u ocultar en el editor.
-- **Joystick flotante:** como en los juegos de ahora, el centro del joystick nace donde cae el dedo en la parte izquierda baja de la pantalla, sigue el arrastre dentro de esa parte con más espacio para moverlo y al soltar vuelve a su lugar. No se hizo más grande: mismo tamaño, mismo reloj.
+- **Joystick flotante:** el centro del joystick nace donde cae el dedo en la parte izquierda baja de la pantalla, sigue el arrastre dentro de esa parte con más espacio para moverlo y al soltar vuelve a su lugar. No se hizo más grande: mismo tamaño.
 - **Cámara al derecho por defecto:** al arrastrar el dedo hacia arriba, la vista sube, siguiendo el dedo. Quien prefiera el estilo contrario puede cambiarlo en MENÚ → Controles.
-- **Cartel de saltar original:** el cartelito de siempre para saltar las cinemáticas sigue ahí, con el texto limpio y la barra de progreso; se salta manteniendo la pantalla, como venía.
-- **Actualizaciones de esta variación:** el botón "Actualizaciones" abre las releases de **este** repositorio, nunca las del port original (instalar la versión original perdería la traducción, los controles y el launcher en español).
-- **Sin ventana de Créditos automática** al entrar y **sin botón de Telegram** en el launcher; la autoría original sigue intacta dentro de Créditos.
 - **Arreglos de errores:** rondas de revisión a fondo, error por error, en el launcher, los controles, el mando físico, la importación de archivos, los guardados y las preferencias. Entre otros: los botones ya no se solapan al cambiar su tamaño, un botón viejo de mando ya no reabre pantallas, añadir paquetes de idioma o de texturas ya no invalida las partidas, y la caché de texturas ya reconoce las versiones nuevas.
 
 El detalle de cada versión está en el [registro de cambios](CHANGELOG.md).
