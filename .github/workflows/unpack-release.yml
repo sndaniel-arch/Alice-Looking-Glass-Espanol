@@ -1,0 +1,26 @@
+name: Unpack release v0.32.0.27
+on:
+  push:
+    paths:
+      - 'unpack/**'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack release batches
+        run: |
+          set -euo pipefail
+          for z in unpack/*.zip; do
+            echo "Unpacking $z"
+            unzip -o -q "$z"
+          done
+          rm -rf unpack
+          rm -f .github/workflows/unpack-release.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Release v0.32.0.27: variación en español de Alice (Looking Glass)"
+          git push
