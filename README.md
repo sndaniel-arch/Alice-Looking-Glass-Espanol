@@ -24,9 +24,6 @@ Sobre el port original de Player1444, esta variación mejora la experiencia en e
 - **Joystick flotante:** el centro del joystick nace donde cae el dedo en la parte izquierda baja de la pantalla, sigue el arrastre dentro de esa parte con más espacio para moverlo y al soltar vuelve a su lugar. No se hizo más grande: mismo tamaño.
 - **Cámara al derecho por defecto:** al arrastrar el dedo hacia arriba, la vista sube, siguiendo el dedo. Quien prefiera el estilo contrario puede cambiarlo en MENÚ → Controles.
 - **Arreglos de errores:** rondas de revisión a fondo, error por error, en el launcher, los controles, el mando físico, la importación de archivos, los guardados y las preferencias. Entre otros: los botones ya no se solapan al cambiar su tamaño, un botón viejo de mando ya no reabre pantallas, añadir paquetes de idioma o de texturas ya no invalida las partidas, y la caché de texturas ya reconoce las versiones nuevas.
-
-El detalle de cada versión está en el [registro de cambios](CHANGELOG.md).
-
 Mismo motor, mismos guardados y mismo paquete (`com.lookingglass.alice`): cada versión se instala encima de la anterior sin desinstalar.
 
 ## Qué NO incluye este repositorio
